@@ -1,0 +1,61 @@
+════════════════════════════════════════════════════════════
+                    EMPLOYEE EXPENSE REIMBURSEMENT
+                         ABC Corporation Ltd.
+                      123 Business Street, NY 10001
+════════════════════════════════════════════════════════════
+
+EMPLOYEE INFORMATION
+────────────────────────────────────────────────────────────
+
+Employee ID: EMP12345
+Name: Sarah Johnson
+Email: sarah.johnson@abccorp.com
+Department: Finance & Operations
+Designation: Senior Financial Analyst
+
+════════════════════════════════════════════════════════════
+
+REIMBURSEMENT DETAILS
+────────────────────────────────────────────────────────────
+
+Vendor: TechVendor Solutions Inc.
+Invoice Number: INV-2024-10567
+Invoice Date: January 15, 2024
+Due Date: February 15, 2024
+
+════════════════════════════════════════════════════════════
+
+EXPENSE BREAKDOWN
+────────────────────────────────────────────────────────────
+
+Description                              Amount
+Software License - Annual             $5,000.00
+Cloud Hosting Services                $2,500.00
+Technical Support                     $1,200.00
+                                    ───────────
+Subtotal                             $8,700.00
+Tax Amount (10%)                       $870.00
+                                    ───────────
+Total Amount                         $9,570.00
+
+Currency: USD
+
+════════════════════════════════════════════════════════════
+
+PAYMENT INFORMATION
+────────────────────────────────────────────────────────────
+
+Payment Method: Company Credit Card
+Payment Status: Approved
+Approved By: Manager Name
+Approval Date: January 16, 2024
+
+════════════════════════════════════════════════════════════
+
+Employee Signature: _______________    Date: 15-Jan-2024
+Manager Signature: _______________    Date: 16-Jan-2024
+
+════════════════════════════════════════════════════════════
+              This is an official company document
+                     www.abccorp.com
+════════════════════════════════════════════════════════════

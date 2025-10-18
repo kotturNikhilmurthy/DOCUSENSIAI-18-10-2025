@@ -1,0 +1,66 @@
+════════════════════════════════════════════════════════════
+                         MONTHLY PAYSLIP
+                      XYZ Corporation Limited
+                   456 Corporate Avenue, New York, NY
+════════════════════════════════════════════════════════════
+
+EMPLOYEE INFORMATION
+────────────────────────────────────────────────────────────
+Employee ID: EMP54321
+Name: Jessica Williams
+Email: jessica.williams@xyzcorp.com
+Department: Human Resources
+Designation: HR Manager
+
+════════════════════════════════════════════════════════════
+
+PAYROLL PERIOD: October 2024
+PAYMENT DATE: October 31, 2024
+
+════════════════════════════════════════════════════════════
+
+EARNINGS:
+────────────────────────────────────────────────────────────
+Basic Salary                                      $8,500.00
+House Rent Allowance                              $2,500.00
+Transportation Allowance                          $1,200.00
+Special Allowance                                 $1,800.00
+                                                ───────────
+Gross Earnings                                   $14,000.00
+
+════════════════════════════════════════════════════════════
+
+DEDUCTIONS:
+────────────────────────────────────────────────────────────
+Income Tax                                        $1,800.00
+Social Security                                     $850.00
+Health Insurance                                    $300.00
+Other Deductions                                    $150.00
+                                                ───────────
+Total Deductions                                  $3,100.00
+
+════════════════════════════════════════════════════════════
+
+PAYMENT SUMMARY:
+────────────────────────────────────────────────────────────
+Vendor: XYZ Corporation Limited
+Invoice Number: PAY-OCT-2024-54321
+Invoice Date: October 31, 2024
+Due Date: November 01, 2024
+
+Amount: $14,000.00
+Tax Amount: $3,100.00
+Currency: USD
+Total Amount: $10,900.00
+
+NET PAY: $10,900.00
+
+════════════════════════════════════════════════════════════
+
+PAYMENT METHOD: Direct Bank Transfer
+BANK ACCOUNT: ****7890
+
+════════════════════════════════════════════════════════════
+       This is a computer-generated document
+          No signature required for authenticity
+════════════════════════════════════════════════════════════

@@ -1,0 +1,108 @@
+═══════════════════════════════════════════════════
+          EMPLOYEE EXPENSE REIMBURSEMENT CLAIM
+═══════════════════════════════════════════════════
+
+COMPANY: DataCorp Analytics Ltd.
+Department: Sales & Marketing
+Submission Date: October 18, 2025
+
+═══════════════════════════════════════════════════
+
+EMPLOYEE INFORMATION:
+Employee ID: EMP24680
+Employee Name: Emily Rodriguez
+Email: emily.rodriguez@datacorp.com
+Department: Sales & Marketing
+Position: Regional Sales Manager
+Manager: David Thompson
+Manager Email: david.thompson@datacorp.com
+
+═══════════════════════════════════════════════════
+
+EXPENSE CLAIM DETAILS:
+Claim Number: EXP-2025-3456
+Claim Period: October 1-15, 2025
+Purpose: Client Meetings & Business Development
+Vendor/Purpose: Various Vendors
+Invoice Number: EXP-3456-OCT
+
+═══════════════════════════════════════════════════
+
+EXPENSE BREAKDOWN:
+
+Date        Category             Description              Amount
+────────────────────────────────────────────────────────────────
+Oct 02      Travel              Flight SFO-NYC          $450.00
+Oct 02      Accommodation       Hotel (3 nights)        $675.00
+Oct 03      Meals               Client Dinner            $180.00
+Oct 04      Transportation      Taxi/Uber                $85.00
+Oct 05      Meals               Business Lunch          $120.00
+Oct 08      Travel              Flight NYC-CHI          $380.00
+Oct 08      Accommodation       Hotel (2 nights)        $440.00
+Oct 09      Meals               Client Breakfast         $75.00
+Oct 10      Entertainment       Team Building           $250.00
+Oct 12      Office Supplies     Presentation Materials   $95.00
+Oct 14      Communication       Mobile/Internet          $55.00
+Oct 15      Miscellaneous       Parking Fees             $45.00
+────────────────────────────────────────────────────────────────
+
+                                          Subtotal:    $2,850.00
+                                          GST (5%):      $142.50
+                                          ─────────────────────
+                                          TOTAL:       $2,992.50
+
+═══════════════════════════════════════════════════
+
+PAYMENT INFORMATION:
+Reimbursement Amount: $2,992.50
+Payment Method: Direct Deposit
+Bank Account: ****4567
+Expected Payment Date: October 25, 2025
+
+═══════════════════════════════════════════════════
+
+APPROVAL CHAIN:
+
+Level 1 - Direct Manager:
+Name: David Thompson
+Status: APPROVED
+Date: October 19, 2025
+Signature: _____________________
+
+Level 2 - Finance Manager:
+Name: Lisa Wang
+Status: APPROVED
+Date: October 20, 2025
+Signature: _____________________
+
+═══════════════════════════════════════════════════
+
+ATTACHMENTS:
+✓ Flight Tickets (2)
+✓ Hotel Invoices (2)
+✓ Restaurant Receipts (3)
+✓ Transportation Receipts
+✓ Other Supporting Documents
+
+═══════════════════════════════════════════════════
+
+NOTES:
+- All expenses comply with company policy
+- Receipts attached for amounts over $50
+- Expenses related to Q4 sales campaign
+- Client meetings resulted in 2 new contracts
+
+═══════════════════════════════════════════════════
+
+DECLARATION:
+I certify that the above expenses were incurred for
+legitimate business purposes and all information
+provided is accurate and complete.
+
+Employee Signature: _____________________
+Date: October 18, 2025
+
+═══════════════════════════════════════════════════
+
+For queries, contact: finance@datacorp.com
+DataCorp Analytics Ltd. | Expense Management System

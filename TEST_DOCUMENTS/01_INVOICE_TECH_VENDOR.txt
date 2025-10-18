@@ -1,0 +1,72 @@
+═══════════════════════════════════════════════════
+              INVOICE - TECH VENDOR INC.
+═══════════════════════════════════════════════════
+
+VENDOR INFORMATION:
+Company Name: TechVendor Solutions Inc.
+Address: 123 Innovation Drive, San Francisco, CA 94105
+Phone: +1 (555) 123-4567
+Email: billing@techvendor.com
+
+BILL TO:
+ABC Corporation
+456 Business Plaza
+New York, NY 10001
+
+═══════════════════════════════════════════════════
+
+INVOICE DETAILS:
+Invoice Number: INV-2025-10567
+Invoice Date: October 15, 2025
+Due Date: November 15, 2025
+Purchase Order: PO-45678
+
+═══════════════════════════════════════════════════
+
+EMPLOYEE INFORMATION:
+Employee ID: EMP12345
+Employee Name: Sarah Johnson
+Email: sarah.johnson@abccorp.com
+Department: IT Department
+Phone: +1 (555) 234-5678
+
+═══════════════════════════════════════════════════
+
+ITEMIZED CHARGES:
+
+Item Description                    Qty    Unit Price    Amount
+─────────────────────────────────────────────────────────────
+Software License - Enterprise        10    $450.00      $4,500.00
+Cloud Storage - Premium              5     $200.00      $1,000.00
+Technical Support Package            1     $2,500.00    $2,500.00
+Setup & Configuration                1     $700.00      $700.00
+─────────────────────────────────────────────────────────────
+
+                                    Subtotal:         $8,700.00
+                                    Tax (10%):        $870.00
+                                    ─────────────────────────
+                                    TOTAL:            $9,570.00
+
+═══════════════════════════════════════════════════
+
+PAYMENT DETAILS:
+Payment Terms: Net 30 Days
+Payment Method: Bank Transfer
+Bank Account: ACC-789456123
+Reference: INV-2025-10567
+
+═══════════════════════════════════════════════════
+
+NOTES:
+- All prices in USD
+- Payment due by November 15, 2025
+- Late payments subject to 2% monthly interest
+- For queries, contact billing@techvendor.com
+
+═══════════════════════════════════════════════════
+
+Thank you for your business!
+
+TechVendor Solutions Inc.
+Authorized Signature: _____________________
+Date: October 15, 2025

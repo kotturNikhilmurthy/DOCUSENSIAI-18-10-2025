@@ -1,0 +1,90 @@
+═══════════════════════════════════════════════════
+              MONTHLY PAYSLIP - OCTOBER 2025
+═══════════════════════════════════════════════════
+
+COMPANY: Global Tech Industries
+Address: 789 Corporate Blvd, Austin, TX 78701
+Phone: +1 (555) 987-6543
+Website: www.globaltech.com
+
+═══════════════════════════════════════════════════
+
+EMPLOYEE INFORMATION:
+Employee ID: EMP67890
+Employee Name: Michael Chen
+Email: michael.chen@globaltech.com
+Department: Software Engineering
+Position: Senior Developer
+Join Date: January 15, 2022
+
+═══════════════════════════════════════════════════
+
+PAYROLL PERIOD:
+Month: October 2025
+Pay Period: 01-Oct-2025 to 31-Oct-2025
+Payment Date: November 1, 2025
+Payment Method: Direct Deposit
+
+═══════════════════════════════════════════════════
+
+EARNINGS:
+
+Description                              Amount
+─────────────────────────────────────────────────
+Basic Salary                           $8,500.00
+Housing Allowance                      $1,200.00
+Transport Allowance                      $500.00
+Performance Bonus                      $1,000.00
+Overtime (15 hours @ $75/hr)          $1,125.00
+─────────────────────────────────────────────────
+GROSS EARNINGS:                       $12,325.00
+
+═══════════════════════════════════════════════════
+
+DEDUCTIONS:
+
+Description                              Amount
+─────────────────────────────────────────────────
+Federal Tax (18%)                      $2,218.50
+State Tax (5%)                           $616.25
+Social Security (6.2%)                   $764.15
+Medicare (1.45%)                         $178.71
+Health Insurance                         $350.00
+401(k) Contribution (5%)                 $616.25
+─────────────────────────────────────────────────
+TOTAL DEDUCTIONS:                      $4,743.86
+
+═══════════════════════════════════════════════════
+
+NET PAY:                               $7,581.14
+
+═══════════════════════════════════════════════════
+
+YEAR-TO-DATE SUMMARY:
+YTD Gross Earnings:                  $120,450.00
+YTD Deductions:                       $46,320.45
+YTD Net Pay:                          $74,129.55
+
+═══════════════════════════════════════════════════
+
+BANK DETAILS:
+Bank Name: Chase Bank
+Account Number: ****7890
+Routing Number: 021000021
+Reference: PAYROLL-OCT-2025
+
+═══════════════════════════════════════════════════
+
+LEAVE BALANCE:
+Annual Leave: 12 days remaining
+Sick Leave: 8 days remaining
+Personal Leave: 3 days remaining
+
+═══════════════════════════════════════════════════
+
+This is an electronically generated payslip.
+For queries, contact hr@globaltech.com
+
+Global Tech Industries
+Payroll Department
+Date: November 1, 2025

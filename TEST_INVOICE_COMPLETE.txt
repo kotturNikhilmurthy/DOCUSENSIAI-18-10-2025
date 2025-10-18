@@ -1,0 +1,54 @@
+════════════════════════════════════════════════════════════
+                            INVOICE
+                    Global Tech Solutions Inc.
+               789 Technology Drive, San Francisco, CA 94102
+════════════════════════════════════════════════════════════
+
+BILL TO (Employee Details):
+────────────────────────────────────────────────────────────
+Employee ID: EMP98765
+Name: Michael Chen
+Email: michael.chen@company.com
+Department: Engineering
+Designation: Lead Software Engineer
+
+════════════════════════════════════════════════════════════
+
+INVOICE DETAILS:
+────────────────────────────────────────────────────────────
+Vendor: Global Tech Solutions Inc.
+Invoice Number: INV-2024-55789
+Invoice Date: October 18, 2024
+Due Date: November 18, 2024
+
+════════════════════════════════════════════════════════════
+
+ITEMS & SERVICES:
+────────────────────────────────────────────────────────────
+Description                       Qty      Rate        Amount
+────────────────────────────────────────────────────────────
+Software Development             120    $150.00    $18,000.00
+Cloud Infrastructure              12   $500.00     $6,000.00
+Support & Maintenance              1  $2,000.00    $2,000.00
+Training Services                 40    $200.00    $8,000.00
+
+════════════════════════════════════════════════════════════
+
+PAYMENT SUMMARY:
+────────────────────────────────────────────────────────────
+                                          Amount: $34,000.00
+                                      Tax Amount:  $3,400.00
+                                    ───────────────────────
+                                    Total Amount: $37,400.00
+
+Currency: USD
+
+════════════════════════════════════════════════════════════
+
+PAYMENT TERMS: Net 30 Days
+PAYMENT METHOD: Wire Transfer / Check
+
+────────────────────────────────────────────────────────────
+        Thank you for your business!
+  For questions, contact: billing@globaltechsolutions.com
+════════════════════════════════════════════════════════════

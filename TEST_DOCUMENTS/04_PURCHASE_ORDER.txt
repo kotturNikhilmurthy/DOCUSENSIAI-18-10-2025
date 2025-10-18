@@ -1,0 +1,134 @@
+═══════════════════════════════════════════════════
+                   PURCHASE ORDER
+═══════════════════════════════════════════════════
+
+FROM:
+InnovateTech Corporation
+1200 Enterprise Way, Suite 500
+Seattle, WA 98101
+Phone: +1 (555) 456-7890
+Email: procurement@innovatetech.com
+Tax ID: 98-7654321
+
+═══════════════════════════════════════════════════
+
+TO (VENDOR):
+Office Supplies Plus Inc.
+Vendor: Office Supplies Plus
+Address: 567 Supply Street, Portland, OR 97201
+Phone: +1 (555) 321-9876
+Email: sales@officesuppliesplus.com
+Vendor ID: VEND-8901
+
+═══════════════════════════════════════════════════
+
+PURCHASE ORDER DETAILS:
+PO Number: PO-2025-8901
+Invoice Number: INV-PO-8901
+Date Issued: October 12, 2025
+Required Delivery Date: October 26, 2025
+Payment Terms: Net 45 Days
+Shipping Method: Standard Ground
+
+═══════════════════════════════════════════════════
+
+REQUESTING DEPARTMENT:
+Employee ID: EMP13579
+Employee Name: Robert Martinez
+Email: robert.martinez@innovatetech.com
+Department: Administration
+Phone: +1 (555) 234-8901
+Cost Center: ADMIN-001
+
+═══════════════════════════════════════════════════
+
+ITEMS ORDERED:
+
+Item#   Description                  Qty    Unit Price    Amount
+───────────────────────────────────────────────────────────────
+1001    Executive Office Chairs      25     $350.00      $8,750.00
+1002    Standing Desks               15     $650.00      $9,750.00
+1003    LED Desk Lamps               30     $75.00       $2,250.00
+1004    Wireless Keyboards           30     $85.00       $2,550.00
+1005    Ergonomic Mouse              30     $55.00       $1,650.00
+1006    Monitor Stands               25     $120.00      $3,000.00
+1007    Cable Management Kits        35     $30.00       $1,050.00
+1008    Desk Organizers              30     $45.00       $1,350.00
+1009    Whiteboard (Large)           8      $180.00      $1,440.00
+1010    Office Supplies Bundle       10     $250.00      $2,500.00
+───────────────────────────────────────────────────────────────
+
+                                    Subtotal:        $34,290.00
+                                    Shipping:        $575.00
+                                    Tax (8.5%):      $2,913.53
+                                    ───────────────────────────
+                                    TOTAL:           $37,778.53
+
+═══════════════════════════════════════════════════
+
+SHIPPING ADDRESS:
+InnovateTech Corporation
+Building B - Receiving Dock
+1200 Enterprise Way
+Seattle, WA 98101
+Attention: Facilities Management
+
+BILLING ADDRESS:
+InnovateTech Corporation
+Accounts Payable Department
+1200 Enterprise Way, Suite 500
+Seattle, WA 98101
+
+═══════════════════════════════════════════════════
+
+SPECIAL INSTRUCTIONS:
+- Deliver between 8:00 AM - 4:00 PM, Monday-Friday
+- Call 30 minutes before arrival
+- Contact: Sarah Williams (555) 234-5678
+- Assembly required for chairs and desks
+- Pack items securely to prevent damage
+- Provide tracking information upon shipment
+
+═══════════════════════════════════════════════════
+
+PAYMENT INFORMATION:
+Payment Terms: Net 45 Days
+Payment Due Date: November 26, 2025
+Invoice should reference: PO-2025-8901
+Send invoices to: ap@innovatetech.com
+
+═══════════════════════════════════════════════════
+
+APPROVALS:
+
+Requested By:
+Name: Robert Martinez
+Title: Office Manager
+Date: October 12, 2025
+Signature: _____________________
+
+Approved By:
+Name: Jennifer Park
+Title: Finance Director
+Date: October 13, 2025
+Signature: _____________________
+
+═══════════════════════════════════════════════════
+
+TERMS & CONDITIONS:
+1. Vendor must comply with delivery schedule
+2. All items must meet quality standards
+3. Damaged items will be rejected
+4. Payment upon receipt of goods and invoice
+5. Warranty: 1 year on all furniture items
+
+═══════════════════════════════════════════════════
+
+This Purchase Order constitutes a binding agreement.
+
+InnovateTech Corporation
+Procurement Department
+Date: October 12, 2025
+
+For questions, contact: procurement@innovatetech.com
+Phone: +1 (555) 456-7890 ext. 123
